@@ -1,4 +1,5 @@
 import request from "supertest";
+import { describe, it, expect } from "bun:test";
 import App from "../src/core/App";
 
 describe("Auth", () => {
