@@ -1,0 +1,20 @@
+
+version: "3.8"
+
+volumes:
+  review_nodets_db_vol_dev: 
+    name: review_nodets_db_vol_dev
+
+services:
+  review_nodets_db: 
+    ports:
+      - protocol: tcp
+        target: 3306
+        published: 5434
+    volumes:
+      - type: volume
+        source: review_nodets_db_vol_dev
+        target: /var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: dev123
+      MYSQL_DATABASE: review_nodets_dev

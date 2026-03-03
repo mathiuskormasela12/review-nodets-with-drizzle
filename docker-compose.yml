@@ -1,0 +1,8 @@
+
+version: "3.8"
+
+services:
+  review_nodets_db: 
+    container_name: review_nodets_db
+    image: mysql:8.0
+    
